@@ -49,7 +49,7 @@ photos:
   - ~/assets/uploads/karavanas26-7.jpg
   - ~/assets/uploads/karavanas26-8.jpg
   - ~/assets/uploads/karavanas26-9.jpg
-order: 0
+order: 2
 season: 2026m. gruodžio 10-12d
 layout: image-right
 focal: 70% 50%
