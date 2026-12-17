@@ -17,7 +17,7 @@ photos:
   - ~/assets/uploads/dsc_9709.jpg
   - ~/assets/uploads/dsc_9387_original.jpg
   - ~/assets/uploads/dsc_9741.jpg
-order: 0
+order: 1
 brand: Forma hair studio / hairjam
 layout: image-right
 focal: 0% 50%
