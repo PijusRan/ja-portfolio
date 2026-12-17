@@ -18,7 +18,7 @@ photos:
   - ~/assets/uploads/dsc_6216.jpg
   - ~/assets/uploads/dsc_6162.jpg
   - ~/assets/uploads/dsc_6137.jpg
-order: 0
+order: 6
 layout: image-left
 focal: 50% 50%
 ---
